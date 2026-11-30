@@ -67,6 +67,7 @@ Daily solutions to LeetCode problems, written in C++. Consistently solving and i
 | [0409-longest-palindrome](https://github.com/dhruvjoshi137/Leetcode_Solutions/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/dhruvjoshi137/Leetcode_Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0474-ones-and-zeroes](https://github.com/dhruvjoshi137/Leetcode_Solutions/tree/master/0474-ones-and-zeroes) |
+| [0482-license-key-formatting](https://github.com/dhruvjoshi137/Leetcode_Solutions/tree/master/0482-license-key-formatting) |
 | [0516-longest-palindromic-subsequence](https://github.com/dhruvjoshi137/Leetcode_Solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/dhruvjoshi137/Leetcode_Solutions/tree/master/0583-delete-operation-for-two-strings) |
 | [0657-robot-return-to-origin](https://github.com/dhruvjoshi137/Leetcode_Solutions/tree/master/0657-robot-return-to-origin) |
